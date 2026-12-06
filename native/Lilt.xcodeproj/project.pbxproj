@@ -1,0 +1,581 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01E7FD380E0A67FBB581C01C /* AnswerField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6735C94A84274FF144173569 /* AnswerField.swift */; };
+		02B689D9D41A3F81E5C29725 /* LiltCore in Frameworks */ = {isa = PBXBuildFile; productRef = B22D743259A9578F9A3E2228 /* LiltCore */; };
+		03C19EFAF5E25714820CCF09 /* SentenceAnswerField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B186170C6620E7E484D86FD /* SentenceAnswerField.swift */; };
+		0DA1D16CA11C913993F4A182 /* LoomTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1BBD82EDFB56C1C80080C14 /* LoomTokens.swift */; };
+		158C9BFAEB42374ED93F1911 /* ProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5FB7BFD1829929E06C8E9CB /* ProgressView.swift */; };
+		24913048ACD0D2F9649F93B7 /* THIRD_PARTY_NOTICES.md in Resources */ = {isa = PBXBuildFile; fileRef = 077D820F5D3686909646D595 /* THIRD_PARTY_NOTICES.md */; };
+		2E44DC400BE97E1C2B8DD086 /* LiltStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5A359BF168A523DA518A54A /* LiltStyle.swift */; };
+		2EB9870ED0DC93D27BB2AB8B /* ClozePrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06F250B01F6661AF59766D7A /* ClozePrompt.swift */; };
+		2FB12A38505EEF2E64AF7751 /* THIRD_PARTY_NOTICES.md in Resources */ = {isa = PBXBuildFile; fileRef = 077D820F5D3686909646D595 /* THIRD_PARTY_NOTICES.md */; };
+		321CF0BD5972F1F7E6B60AE2 /* PreferencesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DD1C417883E644086BA7170 /* PreferencesView.swift */; };
+		369D6A86C2BB3BC5C88A72A1 /* VocabularyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85AE3BD7644B0CBCFEA1631D /* VocabularyView.swift */; };
+		449C3A95D87DC213C8890A44 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = D2383F14BA9829A1A3A24802 /* LICENSE */; };
+		4A1B447CEB236A6EA38681F0 /* ProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5FB7BFD1829929E06C8E9CB /* ProgressView.swift */; };
+		64724D473FC885DB576BA984 /* LiltRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A6B435736AF409A27C646A /* LiltRootView.swift */; };
+		6AA4FEB510A74C5A4CB68D5D /* LiltModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC663B6547088C8BDDBEBBD0 /* LiltModel.swift */; };
+		6E19D4013AD652814BA79706 /* LiltModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC663B6547088C8BDDBEBBD0 /* LiltModel.swift */; };
+		7170FC8723E7249A5BBCCB15 /* LoomColors.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B7C954DB2BDF299D4A7AB7E7 /* LoomColors.xcassets */; };
+		8AC8CE3F12EED620FF03759B /* Metric.swift in Sources */ = {isa = PBXBuildFile; fileRef = 324B086DC31FB61D51B46B4A /* Metric.swift */; };
+		8FA8E7BE24D367CD1A4E8D74 /* LoomColors.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B7C954DB2BDF299D4A7AB7E7 /* LoomColors.xcassets */; };
+		9124371132CF7BADE93454F2 /* PracticePrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C49F1B3D2406B2343396450 /* PracticePrompt.swift */; };
+		91E368553D4AAA9709ABEC3D /* LiltRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A6B435736AF409A27C646A /* LiltRootView.swift */; };
+		99CF59598A08F04C3DCC5389 /* PracticePrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C49F1B3D2406B2343396450 /* PracticePrompt.swift */; };
+		A35A3405BEA15082F1E10560 /* LiltStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5A359BF168A523DA518A54A /* LiltStyle.swift */; };
+		BAE137D5910BBFEF3B06ABD2 /* PracticeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D2665CF53B69C46FEB48472 /* PracticeView.swift */; };
+		C27FFD0D31905B0556D4844E /* SentenceAnswerField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B186170C6620E7E484D86FD /* SentenceAnswerField.swift */; };
+		C64C1F9D2ABDF58136ABD23C /* PracticeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D2665CF53B69C46FEB48472 /* PracticeView.swift */; };
+		CA6D6DB945B241FB610CA60C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 734826264CA6B196B85A7E99 /* Assets.xcassets */; };
+		CC3C395B1352A9229C4F38D4 /* LiltCore in Frameworks */ = {isa = PBXBuildFile; productRef = C6826BE08482DF52EACEB42B /* LiltCore */; };
+		D462BF4AB1F808D4FA201096 /* ClozePrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06F250B01F6661AF59766D7A /* ClozePrompt.swift */; };
+		D4F12F2DD5FA30CE55E396E2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 734826264CA6B196B85A7E99 /* Assets.xcassets */; };
+		D66ABA837FA4E5685C0D9827 /* LoomTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1BBD82EDFB56C1C80080C14 /* LoomTokens.swift */; };
+		D6C5CB8D25DCEDC7833C7ECE /* Metric.swift in Sources */ = {isa = PBXBuildFile; fileRef = 324B086DC31FB61D51B46B4A /* Metric.swift */; };
+		D8B88420AB264E02B6176DAA /* AnswerField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6735C94A84274FF144173569 /* AnswerField.swift */; };
+		ECE2E9CD772DD1EE444071A6 /* LiltApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFD64C03E38E8A75CA1C74D1 /* LiltApp.swift */; };
+		ED70E4DA8BF84D0D204E4708 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = D2383F14BA9829A1A3A24802 /* LICENSE */; };
+		F091A20130421E838884234D /* PreferencesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DD1C417883E644086BA7170 /* PreferencesView.swift */; };
+		F369954F6A793DDE14D8DBF9 /* VocabularyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85AE3BD7644B0CBCFEA1631D /* VocabularyView.swift */; };
+		F92914E390F08E82DA4DE758 /* LiltApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFD64C03E38E8A75CA1C74D1 /* LiltApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		04A6B435736AF409A27C646A /* LiltRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiltRootView.swift; sourceTree = "<group>"; };
+		06F250B01F6661AF59766D7A /* ClozePrompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClozePrompt.swift; sourceTree = "<group>"; };
+		077D820F5D3686909646D595 /* THIRD_PARTY_NOTICES.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = THIRD_PARTY_NOTICES.md; sourceTree = "<group>"; };
+		324B086DC31FB61D51B46B4A /* Metric.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Metric.swift; sourceTree = "<group>"; };
+		4B186170C6620E7E484D86FD /* SentenceAnswerField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SentenceAnswerField.swift; sourceTree = "<group>"; };
+		6735C94A84274FF144173569 /* AnswerField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnswerField.swift; sourceTree = "<group>"; };
+		6C49F1B3D2406B2343396450 /* PracticePrompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticePrompt.swift; sourceTree = "<group>"; };
+		6D2665CF53B69C46FEB48472 /* PracticeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeView.swift; sourceTree = "<group>"; };
+		734826264CA6B196B85A7E99 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7936C0984332A9F342A9A088 /* LiltIOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LiltIOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		80427403D622918D16103EB0 /* native */ = {isa = PBXFileReference; lastKnownFileType = folder; name = native; path = .; sourceTree = SOURCE_ROOT; };
+		85AE3BD7644B0CBCFEA1631D /* VocabularyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VocabularyView.swift; sourceTree = "<group>"; };
+		8DD1C417883E644086BA7170 /* PreferencesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferencesView.swift; sourceTree = "<group>"; };
+		9E48A42E6E097E795D530100 /* LiltMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LiltMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B5FB7BFD1829929E06C8E9CB /* ProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressView.swift; sourceTree = "<group>"; };
+		B7C954DB2BDF299D4A7AB7E7 /* LoomColors.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = LoomColors.xcassets; sourceTree = "<group>"; };
+		BC663B6547088C8BDDBEBBD0 /* LiltModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiltModel.swift; sourceTree = "<group>"; };
+		D1BBD82EDFB56C1C80080C14 /* LoomTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoomTokens.swift; sourceTree = "<group>"; };
+		D2383F14BA9829A1A3A24802 /* LICENSE */ = {isa = PBXFileReference; path = LICENSE; sourceTree = "<group>"; };
+		EFD64C03E38E8A75CA1C74D1 /* LiltApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiltApp.swift; sourceTree = "<group>"; };
+		F5A359BF168A523DA518A54A /* LiltStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiltStyle.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6CA70113F4AFBAF9F3CE6965 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				02B689D9D41A3F81E5C29725 /* LiltCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E06E2FDDDB3889E110290855 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC3C395B1352A9229C4F38D4 /* LiltCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		02E9BCBD4FE90A1BF3723822 /* LiltApp */ = {
+			isa = PBXGroup;
+			children = (
+				6735C94A84274FF144173569 /* AnswerField.swift */,
+				734826264CA6B196B85A7E99 /* Assets.xcassets */,
+				EFD64C03E38E8A75CA1C74D1 /* LiltApp.swift */,
+				BC663B6547088C8BDDBEBBD0 /* LiltModel.swift */,
+				04A6B435736AF409A27C646A /* LiltRootView.swift */,
+				F5A359BF168A523DA518A54A /* LiltStyle.swift */,
+				6D2665CF53B69C46FEB48472 /* PracticeView.swift */,
+				8DD1C417883E644086BA7170 /* PreferencesView.swift */,
+				B5FB7BFD1829929E06C8E9CB /* ProgressView.swift */,
+				4B186170C6620E7E484D86FD /* SentenceAnswerField.swift */,
+				85AE3BD7644B0CBCFEA1631D /* VocabularyView.swift */,
+				ECC4D9960825FAA12A5A29FC /* Generated */,
+			);
+			name = LiltApp;
+			path = Sources/LiltApp;
+			sourceTree = "<group>";
+		};
+		45723869355B6CCB9938CC33 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7936C0984332A9F342A9A088 /* LiltIOS.app */,
+				9E48A42E6E097E795D530100 /* LiltMac.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		641A3C8B32D05623B346FD65 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				80427403D622918D16103EB0 /* native */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		6530FD5C82B87558A819C0EF /* lilt */ = {
+			isa = PBXGroup;
+			children = (
+				D2383F14BA9829A1A3A24802 /* LICENSE */,
+				077D820F5D3686909646D595 /* THIRD_PARTY_NOTICES.md */,
+			);
+			name = lilt;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		8CE702A5C3E53EBEB4C9EDB6 = {
+			isa = PBXGroup;
+			children = (
+				6530FD5C82B87558A819C0EF /* lilt */,
+				02E9BCBD4FE90A1BF3723822 /* LiltApp */,
+				641A3C8B32D05623B346FD65 /* Packages */,
+				45723869355B6CCB9938CC33 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		ECC4D9960825FAA12A5A29FC /* Generated */ = {
+			isa = PBXGroup;
+			children = (
+				06F250B01F6661AF59766D7A /* ClozePrompt.swift */,
+				B7C954DB2BDF299D4A7AB7E7 /* LoomColors.xcassets */,
+				D1BBD82EDFB56C1C80080C14 /* LoomTokens.swift */,
+				324B086DC31FB61D51B46B4A /* Metric.swift */,
+				6C49F1B3D2406B2343396450 /* PracticePrompt.swift */,
+			);
+			path = Generated;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D8DA07ED04BD54020D72BEBC /* LiltMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3603908786257F84E20C39EC /* Build configuration list for PBXNativeTarget "LiltMac" */;
+			buildPhases = (
+				0E0F1A3E305B08163C82617D /* Sources */,
+				9AEDCA48A863432C737069DE /* Resources */,
+				E06E2FDDDB3889E110290855 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LiltMac;
+			packageProductDependencies = (
+				C6826BE08482DF52EACEB42B /* LiltCore */,
+			);
+			productName = LiltMac;
+			productReference = 9E48A42E6E097E795D530100 /* LiltMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E24B8D802ADF05EFE676AF15 /* LiltIOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3D0524D4827F143B543AB9A6 /* Build configuration list for PBXNativeTarget "LiltIOS" */;
+			buildPhases = (
+				03B15F84C5B0BF28FB232201 /* Sources */,
+				5F26BB397EC28E00DE2C977C /* Resources */,
+				6CA70113F4AFBAF9F3CE6965 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LiltIOS;
+			packageProductDependencies = (
+				B22D743259A9578F9A3E2228 /* LiltCore */,
+			);
+			productName = LiltIOS;
+			productReference = 7936C0984332A9F342A9A088 /* LiltIOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		33474C1EC9D450133A7D2279 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					D8DA07ED04BD54020D72BEBC = {
+						ProvisioningStyle = Automatic;
+					};
+					E24B8D802ADF05EFE676AF15 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 92F33162CA1035D3FCE1BE20 /* Build configuration list for PBXProject "Lilt" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 8CE702A5C3E53EBEB4C9EDB6;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				6879D884A878BF4E4C28F968 /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 45723869355B6CCB9938CC33 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D8DA07ED04BD54020D72BEBC /* LiltMac */,
+				E24B8D802ADF05EFE676AF15 /* LiltIOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5F26BB397EC28E00DE2C977C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D4F12F2DD5FA30CE55E396E2 /* Assets.xcassets in Resources */,
+				ED70E4DA8BF84D0D204E4708 /* LICENSE in Resources */,
+				7170FC8723E7249A5BBCCB15 /* LoomColors.xcassets in Resources */,
+				2FB12A38505EEF2E64AF7751 /* THIRD_PARTY_NOTICES.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9AEDCA48A863432C737069DE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA6D6DB945B241FB610CA60C /* Assets.xcassets in Resources */,
+				449C3A95D87DC213C8890A44 /* LICENSE in Resources */,
+				8FA8E7BE24D367CD1A4E8D74 /* LoomColors.xcassets in Resources */,
+				24913048ACD0D2F9649F93B7 /* THIRD_PARTY_NOTICES.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		03B15F84C5B0BF28FB232201 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D8B88420AB264E02B6176DAA /* AnswerField.swift in Sources */,
+				D462BF4AB1F808D4FA201096 /* ClozePrompt.swift in Sources */,
+				F92914E390F08E82DA4DE758 /* LiltApp.swift in Sources */,
+				6AA4FEB510A74C5A4CB68D5D /* LiltModel.swift in Sources */,
+				91E368553D4AAA9709ABEC3D /* LiltRootView.swift in Sources */,
+				A35A3405BEA15082F1E10560 /* LiltStyle.swift in Sources */,
+				D66ABA837FA4E5685C0D9827 /* LoomTokens.swift in Sources */,
+				8AC8CE3F12EED620FF03759B /* Metric.swift in Sources */,
+				99CF59598A08F04C3DCC5389 /* PracticePrompt.swift in Sources */,
+				C64C1F9D2ABDF58136ABD23C /* PracticeView.swift in Sources */,
+				321CF0BD5972F1F7E6B60AE2 /* PreferencesView.swift in Sources */,
+				4A1B447CEB236A6EA38681F0 /* ProgressView.swift in Sources */,
+				03C19EFAF5E25714820CCF09 /* SentenceAnswerField.swift in Sources */,
+				F369954F6A793DDE14D8DBF9 /* VocabularyView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0E0F1A3E305B08163C82617D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				01E7FD380E0A67FBB581C01C /* AnswerField.swift in Sources */,
+				2EB9870ED0DC93D27BB2AB8B /* ClozePrompt.swift in Sources */,
+				ECE2E9CD772DD1EE444071A6 /* LiltApp.swift in Sources */,
+				6E19D4013AD652814BA79706 /* LiltModel.swift in Sources */,
+				64724D473FC885DB576BA984 /* LiltRootView.swift in Sources */,
+				2E44DC400BE97E1C2B8DD086 /* LiltStyle.swift in Sources */,
+				0DA1D16CA11C913993F4A182 /* LoomTokens.swift in Sources */,
+				D6C5CB8D25DCEDC7833C7ECE /* Metric.swift in Sources */,
+				9124371132CF7BADE93454F2 /* PracticePrompt.swift in Sources */,
+				BAE137D5910BBFEF3B06ABD2 /* PracticeView.swift in Sources */,
+				F091A20130421E838884234D /* PreferencesView.swift in Sources */,
+				158C9BFAEB42374ED93F1911 /* ProgressView.swift in Sources */,
+				C27FFD0D31905B0556D4844E /* SentenceAnswerField.swift in Sources */,
+				369D6A86C2BB3BC5C88A72A1 /* VocabularyView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3D5A24B4128270E714A7600B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.lilt.language.macos;
+				PRODUCT_NAME = Lilt;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		3EF22CFB5840C4902252AAD8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Lilt;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4E77728DECB90D058052A5A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Lilt;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		9D5328C8C3CC3518D147FA13 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.lilt.language;
+				PRODUCT_NAME = Lilt;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C9CA940623581FB0F455C25F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.lilt.language.macos;
+				PRODUCT_NAME = Lilt;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		E541820C89155ACA9A1295AD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.lilt.language;
+				PRODUCT_NAME = Lilt;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3603908786257F84E20C39EC /* Build configuration list for PBXNativeTarget "LiltMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D5A24B4128270E714A7600B /* Debug */,
+				C9CA940623581FB0F455C25F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3D0524D4827F143B543AB9A6 /* Build configuration list for PBXNativeTarget "LiltIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E541820C89155ACA9A1295AD /* Debug */,
+				9D5328C8C3CC3518D147FA13 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		92F33162CA1035D3FCE1BE20 /* Build configuration list for PBXProject "Lilt" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3EF22CFB5840C4902252AAD8 /* Debug */,
+				4E77728DECB90D058052A5A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		6879D884A878BF4E4C28F968 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B22D743259A9578F9A3E2228 /* LiltCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LiltCore;
+		};
+		C6826BE08482DF52EACEB42B /* LiltCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LiltCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 33474C1EC9D450133A7D2279 /* Project object */;
+}

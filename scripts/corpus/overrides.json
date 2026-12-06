@@ -1,0 +1,43 @@
+{
+  "es": {
+    "los": "the (masculine plural)",
+    "una": "a / an (feminine singular)",
+    "lo": "him / it (direct object)",
+    "al": "to the (a + el)",
+    "le": "to him / to her / to you (formal)",
+    "te": "you / to you (informal object pronoun)",
+    "estoy": "I am (state or location)",
+    "había": "there was / there were; had (from haber)",
+    "eres": "you are (informal singular, from ser)",
+    "sé": "I know (a fact or skill)",
+    "ti": "you (after a preposition)",
+    "he": "I have (auxiliary, as in I have eaten)"
+  },
+  "uk": {
+    "я": "я",
+    "як": "как",
+    "за": "за / в течение (предлог)",
+    "один": "один",
+    "два": "два",
+    "три": "три",
+    "о": "о / об; в (при указании времени)",
+    "багато": "много",
+    "ніж": "чем (при сравнении); нож",
+    "кілька": "несколько",
+    "став": "стал (от стати); пруд",
+    "мати": "иметь; мать",
+    "особливо": "особенно",
+    "голова": "голова / глава / председатель",
+    "закон": "закон"
+  },
+  "ka": {
+    "ვიცი": "I know",
+    "მჭირდება": "I need",
+    "მგონია": "I think / it seems to me",
+    "მყავს": "I have (a person or animal)",
+    "მიყვარს": "I love",
+    "მახსოვს": "I remember",
+    "მესმის": "I understand / I hear",
+    "შეძლება": "to be able to"
+  }
+}

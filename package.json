@@ -1,0 +1,44 @@
+{
+  "name": "lilt",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "predev": "npm run loom:tokens",
+    "dev": "vite --host 127.0.0.1",
+    "build": "npm run loom:tokens && tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "loom:tokens": "node --import tsx node_modules/@loom/compiler/src/cli.ts tokens build",
+    "loom:check": "node --import tsx node_modules/@loom/compiler/src/cli.ts extract && node --import tsx node_modules/@loom/compiler/src/cli.ts lint",
+    "native:generate": "npm run loom:tokens && npm run loom:check && node --import tsx scripts/native/build.ts",
+    "native:check": "npm run loom:tokens && npm run loom:check && node --import tsx scripts/native/build.ts --check",
+    "native:editors:check": "node --import tsx scripts/native/check-editors.ts",
+    "native:preview": "npm run native:check && node --import tsx scripts/native/render-preview.ts",
+    "native:project": "npm run native:generate && cd native && xcodegen generate"
+  },
+  "dependencies": {
+    "@loom/primitives": "file:../loom/packages/primitives",
+    "lucide-react": "^1.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "ts-fsrs": "5.4.2"
+  },
+  "devDependencies": {
+    "@loom/compiler": "file:../loom/packages/compiler",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "esbuild": "0.28.2",
+    "tsx": "^4.23.1",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.0",
+    "vitest": "^3.2.4"
+  }
+}

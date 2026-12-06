@@ -1,0 +1,62 @@
+name: Lilt
+options:
+  deploymentTarget:
+    iOS: "17.0"
+    macOS: "14.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    GENERATE_INFOPLIST_FILE: YES
+    INFOPLIST_KEY_CFBundleDisplayName: Lilt
+    CODE_SIGN_STYLE: Automatic
+packages:
+  LiltNative:
+    path: .
+targetTemplates:
+  LiltApp:
+    type: application
+    sources:
+      - Sources/LiltApp
+      - path: ../LICENSE
+        buildPhase: resources
+      - path: ../THIRD_PARTY_NOTICES.md
+        buildPhase: resources
+    dependencies:
+      - package: LiltNative
+        product: LiltCore
+    settings:
+      base:
+        PRODUCT_NAME: Lilt
+        ENABLE_APP_SANDBOX: YES
+        ENABLE_USER_SELECTED_FILES: readwrite
+        ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS: NO
+targets:
+  LiltMac:
+    templates: [LiltApp]
+    platform: macOS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.lilt.language.macos
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.education
+  LiltIOS:
+    templates: [LiltApp]
+    platform: iOS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.lilt.language
+        TARGETED_DEVICE_FAMILY: "1,2"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+schemes:
+  LiltMac:
+    build:
+      targets:
+        LiltMac: all
+  LiltIOS:
+    build:
+      targets:
+        LiltIOS: all

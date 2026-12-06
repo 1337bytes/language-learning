@@ -1,0 +1,24 @@
+{
+  "es": {
+    "words": 1490,
+    "sentences": 1307,
+    "withSentenceAlternatives": 184,
+    "maximumWordRank": 2991,
+    "sha256": "ea8aff9dcf0c42b58da8c27fb866072e48777495fd2a79a9f804031ab744938b"
+  },
+  "uk": {
+    "words": 1514,
+    "sentences": 1501,
+    "withSentenceAlternatives": 64,
+    "maximumWordRank": 6895,
+    "sha256": "485a829fbb33509d3b92c2d0b43b15109f125a8ebd9653a8a7f29a1ef9bc197a",
+    "retiredEntries": 1
+  },
+  "ka": {
+    "words": 1421,
+    "sentences": 994,
+    "withSentenceAlternatives": 178,
+    "maximumWordRank": 1421,
+    "sha256": "c93da2098b7b33d22b522828891bb4fa1eb663cd5d2e7c06c3d2f6f75ae73355"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "es-dictionary.data": {
+    "url": "https://raw.githubusercontent.com/doozan/spanish_data/master/es-en.data",
+    "sha256": "a228f069c5983ee2a598515b55dc3818eddfe24d2d08d68cd44c33517353e350"
+  },
+  "es-sentences.tsv": {
+    "url": "https://raw.githubusercontent.com/doozan/spanish_data/master/sentences.tsv",
+    "sha256": "c354b63ad897bf719bf3d94e99f9bd6f3fa9989e7fcabd1d08f207f277925663"
+  },
+  "ka-frequency.csv": {
+    "url": "https://easygeorgian.com/data/spoken-georgian-frequency/spoken-georgian-frequency-v2026-07.csv",
+    "sha256": "0756b049e2199af61d2232c0f95abb0df1dd7eeb6e8ce93da136e183bae12587"
+  },
+  "ru-dictionary.jsonl.gz": {
+    "url": "https://kaikki.org/dictionary/downloads/ru/ru-extract.jsonl.gz",
+    "sha256": "fdcb978c76b660e0e43977bbf7487c812e6d42e965b0a73e3f5b4ba6981174c4"
+  },
+  "common-forms.json": {
+    "path": "scripts/corpus/common-forms.json",
+    "license": "CC BY-SA 4.0",
+    "sha256": "a506f46551f409104774678974b2e52c10ebaf9b4b869ddebb27cd288cb1b6db"
+  },
+  "sentence-exclusions.json": {
+    "path": "scripts/corpus/sentence-exclusions.json",
+    "sha256": "4dc0db268b6edccc6e971bec67bfafa073fa1831169cf78dab05041add74b48f"
+  },
+  "sense-reviews.json": {
+    "path": "scripts/corpus/sense-reviews.json",
+    "license": "CC BY-SA 4.0",
+    "sha256": "645b25cd23c627ebb0550b88a2e05e7d82c4e84c92793a5772bb11c55705bc47"
+  },
+  "kat-eng-pairs.json": {
+    "url": "https://api.tatoeba.org/v1/sentences",
+    "sha256": "fc1171c3237ba48db3d4e5a2a893362df7eae0fb2f5bd724e4865b9e87d65e63"
+  },
+  "ukr-rus-5-12-pairs.json": {
+    "url": "https://api.tatoeba.org/v1/sentences",
+    "sha256": "35fbf22255c1c4129def392dbf41be7324cce44f0fb994d70194ac942824bdbd"
+  },
+  "ukr-rus-pairs.json": {
+    "url": "https://api.tatoeba.org/v1/sentences",
+    "sha256": "6849c2c95e50b3052c51f693984df00cd37e428c7fe4876b0b333df853b1a728"
+  }
+}

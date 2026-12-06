@@ -1,0 +1,1361 @@
+{
+  "uk": [
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=він&oldid=88310189#Ukrainian",
+      "forms": [
+        {
+          "word": "мене",
+          "meaning": "меня",
+          "note": "Форма местоимения я: родительный или винительный падеж."
+        },
+        {
+          "word": "мені",
+          "meaning": "мне",
+          "note": "Форма местоимения я: дательный падеж; также употребляется с предлогами в местном падеже."
+        },
+        {
+          "word": "тебе",
+          "meaning": "тебя",
+          "note": "Форма местоимения ти: родительный или винительный падеж. Не путайте с русским «тебе»."
+        },
+        {
+          "word": "тобі",
+          "meaning": "тебе",
+          "note": "Форма местоимения ти: дательный падеж; также употребляется в местном падеже."
+        },
+        {
+          "word": "його",
+          "meaning": "его (кого?)",
+          "note": "Форма він или воно: родительный или винительный падеж. После предлога используется нього."
+        },
+        {
+          "word": "йому",
+          "meaning": "ему",
+          "note": "Дательный падеж местоимений він и воно: кому?"
+        },
+        {
+          "word": "нього",
+          "meaning": "него (после предлога)",
+          "note": "Форма його с начальным н после предлога."
+        },
+        {
+          "word": "ньому",
+          "meaning": "нём (о ком?)",
+          "note": "Местный падеж местоимений він и воно; употребляется с предлогом."
+        },
+        {
+          "word": "її",
+          "meaning": "её (кого?)",
+          "note": "Родительный или винительный падеж местоимения вона. После предлога используется неї."
+        },
+        {
+          "word": "їй",
+          "meaning": "ей (кому?)",
+          "note": "Дательный падеж местоимения вона. Буквы ї и й различаются."
+        },
+        {
+          "word": "неї",
+          "meaning": "неё (после предлога)",
+          "note": "Форма її с начальным н после предлога."
+        },
+        {
+          "word": "ній",
+          "meaning": "ней (о ком?)",
+          "note": "Местный падеж местоимения вона; употребляется с предлогом."
+        },
+        {
+          "word": "нас",
+          "meaning": "нас",
+          "note": "Форма местоимения ми: родительный, винительный или местный падеж."
+        },
+        {
+          "word": "нам",
+          "meaning": "нам",
+          "note": "Дательный падеж местоимения ми: кому?"
+        },
+        {
+          "word": "вас",
+          "meaning": "вас",
+          "note": "Форма местоимения ви: родительный, винительный или местный падеж."
+        },
+        {
+          "word": "вам",
+          "meaning": "вам",
+          "note": "Дательный падеж местоимения ви: кому?"
+        },
+        {
+          "word": "їх",
+          "meaning": "их (кого?)",
+          "note": "Родительный или винительный падеж местоимения вони. После предлога используется них."
+        },
+        {
+          "word": "їм",
+          "meaning": "им (кому?)",
+          "note": "Дательный падеж местоимения вони. Не путайте с одноимённой формой глагола їсти."
+        },
+        {
+          "word": "них",
+          "meaning": "них (после предлога)",
+          "note": "Форма местоимения вони после предлога: родительный, винительный или местный падеж."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=бути&oldid=84761999#Ukrainian",
+      "forms": [
+        {
+          "word": "є",
+          "meaning": "есть (существует)",
+          "note": "Настоящее время глагола бути. Это не глагол їсти — принимать пищу."
+        },
+        {
+          "word": "був",
+          "meaning": "был",
+          "note": "Глагол бути: прошедшее время, мужской род."
+        },
+        {
+          "word": "була",
+          "meaning": "была",
+          "note": "Глагол бути: прошедшее время, женский род."
+        },
+        {
+          "word": "було",
+          "meaning": "было",
+          "note": "Глагол бути: прошедшее время, средний род."
+        },
+        {
+          "word": "були",
+          "meaning": "были",
+          "note": "Глагол бути: прошедшее время, множественное число."
+        },
+        {
+          "word": "буду",
+          "meaning": "буду",
+          "note": "Глагол бути: будущее время, я. Также помогает образовать будущее время других глаголов."
+        },
+        {
+          "word": "будеш",
+          "meaning": "будешь",
+          "note": "Глагол бути: будущее время, ти."
+        },
+        {
+          "word": "буде",
+          "meaning": "будет",
+          "note": "Глагол бути: будущее время, він, вона или воно."
+        },
+        {
+          "word": "будемо",
+          "meaning": "будем",
+          "note": "Глагол бути: будущее время, ми."
+        },
+        {
+          "word": "будете",
+          "meaning": "будете",
+          "note": "Глагол бути: будущее время, ви."
+        },
+        {
+          "word": "будуть",
+          "meaning": "будут",
+          "note": "Глагол бути: будущее время, вони."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=могти&oldid=83580560#Ukrainian",
+      "forms": [
+        {
+          "word": "можу",
+          "meaning": "могу",
+          "note": "Глагол могти: настоящее время, я."
+        },
+        {
+          "word": "можеш",
+          "meaning": "можешь",
+          "note": "Глагол могти: настоящее время, ти."
+        },
+        {
+          "word": "може",
+          "meaning": "может (он / она)",
+          "note": "Глагол могти: настоящее время, він, вона или воно."
+        },
+        {
+          "word": "можемо",
+          "meaning": "можем",
+          "note": "Глагол могти: настоящее время, ми."
+        },
+        {
+          "word": "можете",
+          "meaning": "можете",
+          "note": "Глагол могти: настоящее время, ви."
+        },
+        {
+          "word": "можуть",
+          "meaning": "могут",
+          "note": "Глагол могти: настоящее время, вони."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=знати&oldid=89753318#Ukrainian",
+      "forms": [
+        {
+          "word": "знаю",
+          "meaning": "знаю",
+          "note": "Глагол знати: настоящее время, я."
+        },
+        {
+          "word": "знаєш",
+          "meaning": "знаешь",
+          "note": "Глагол знати: настоящее время, ти."
+        },
+        {
+          "word": "знає",
+          "meaning": "знает",
+          "note": "Глагол знати: настоящее время, він, вона или воно."
+        },
+        {
+          "word": "знаємо",
+          "meaning": "знаем",
+          "note": "Глагол знати: настоящее время, ми."
+        },
+        {
+          "word": "знаєте",
+          "meaning": "знаете",
+          "note": "Глагол знати: настоящее время, ви."
+        },
+        {
+          "word": "знають",
+          "meaning": "знают",
+          "note": "Глагол знати: настоящее время, вони."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=хотіти&oldid=93035912#Ukrainian",
+      "forms": [
+        {
+          "word": "хочу",
+          "meaning": "хочу",
+          "note": "Глагол хотіти: настоящее время, я."
+        },
+        {
+          "word": "хочеш",
+          "meaning": "хочешь",
+          "note": "Глагол хотіти: настоящее время, ти."
+        },
+        {
+          "word": "хоче",
+          "meaning": "хочет",
+          "note": "Глагол хотіти: настоящее время, він, вона или воно."
+        },
+        {
+          "word": "хочемо",
+          "meaning": "хотим",
+          "note": "Глагол хотіти: настоящее время, ми."
+        },
+        {
+          "word": "хочете",
+          "meaning": "хотите",
+          "note": "Глагол хотіти: настоящее время, ви."
+        },
+        {
+          "word": "хочуть",
+          "meaning": "хотят",
+          "note": "Глагол хотіти: настоящее время, вони."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=мати&oldid=95669898#Ukrainian",
+      "forms": [
+        {
+          "word": "маю",
+          "meaning": "имею / у меня есть",
+          "note": "Глагол мати: настоящее время, я."
+        },
+        {
+          "word": "маєш",
+          "meaning": "имеешь / у тебя есть",
+          "note": "Глагол мати: настоящее время, ти."
+        },
+        {
+          "word": "має",
+          "meaning": "имеет / у него есть",
+          "note": "Глагол мати: настоящее время, він, вона или воно."
+        },
+        {
+          "word": "маємо",
+          "meaning": "имеем / у нас есть",
+          "note": "Глагол мати: настоящее время, ми."
+        },
+        {
+          "word": "маєте",
+          "meaning": "имеете / у вас есть",
+          "note": "Глагол мати: настоящее время, ви."
+        },
+        {
+          "word": "мають",
+          "meaning": "имеют / у них есть",
+          "note": "Глагол мати: настоящее время, вони."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=тут&oldid=93122109#Ukrainian",
+      "forms": [
+        {
+          "word": "тут",
+          "meaning": "здесь / тут",
+          "note": "Наречие места: рядом с говорящим."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=завтра&oldid=82652367#Ukrainian",
+      "forms": [
+        {
+          "word": "завтра",
+          "meaning": "завтра",
+          "note": "Наречие времени: на следующий день."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=дякую&oldid=93411262#Ukrainian",
+      "forms": [
+        {
+          "word": "дякую",
+          "meaning": "спасибо / благодарю",
+          "note": "Форма глагола дякувати, которую используют для выражения благодарности."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=цей&oldid=93778023#Ukrainian",
+      "forms": [
+        {
+          "word": "ця",
+          "meaning": "эта (женский род)",
+          "note": "Именительный падеж формы цей, единственное число."
+        },
+        {
+          "word": "ці",
+          "meaning": "эти (множественное число)",
+          "note": "Форма цей: именительный или неодушевлённый винительный падеж."
+        },
+        {
+          "word": "цього",
+          "meaning": "этого (мужской / средний род)",
+          "note": "Родительный падеж цей; также одушевлённый винительный мужского рода."
+        },
+        {
+          "word": "цієї",
+          "meaning": "этой (родительный падеж)",
+          "note": "Форма цей: женский род, единственное число."
+        },
+        {
+          "word": "цих",
+          "meaning": "этих (множественное число)",
+          "note": "Родительный, местный или одушевлённый винительный падеж цей."
+        },
+        {
+          "word": "цьому",
+          "meaning": "этому / этом",
+          "note": "Форма цей: мужской или средний род, дательный или местный падеж."
+        },
+        {
+          "word": "цій",
+          "meaning": "этой (дательный / местный падеж)",
+          "note": "Форма цей: женский род, единственное число."
+        },
+        {
+          "word": "цим",
+          "meaning": "этим (чем? / каким?)",
+          "note": "Форма цей: творительный единственного или дательный множественного числа."
+        },
+        {
+          "word": "цю",
+          "meaning": "эту",
+          "note": "Форма цей: женский род, винительный падеж."
+        },
+        {
+          "word": "цією",
+          "meaning": "этой (творительный падеж)",
+          "note": "Форма цей: женский род, единственное число."
+        },
+        {
+          "word": "цими",
+          "meaning": "этими",
+          "note": "Форма цей: творительный падеж, множественное число."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=той&oldid=92705454#Ukrainian",
+      "forms": [
+        {
+          "word": "те",
+          "meaning": "то (средний род)",
+          "note": "Форма той: именительный или винительный падеж."
+        },
+        {
+          "word": "ті",
+          "meaning": "те (множественное число)",
+          "note": "Форма той: именительный или неодушевлённый винительный падеж."
+        },
+        {
+          "word": "того",
+          "meaning": "того (мужской / средний род)",
+          "note": "Родительный падеж той; также одушевлённый винительный мужского рода."
+        },
+        {
+          "word": "тієї",
+          "meaning": "той (родительный падеж, женский род)",
+          "note": "Форма той: единственное число."
+        },
+        {
+          "word": "тих",
+          "meaning": "тех (множественное число)",
+          "note": "Родительный, местный или одушевлённый винительный падеж той."
+        },
+        {
+          "word": "тій",
+          "meaning": "той (дательный / местный падеж)",
+          "note": "Форма той: женский род, единственное число."
+        },
+        {
+          "word": "тим",
+          "meaning": "тем (чем? / каким?)",
+          "note": "Форма той: творительный единственного или дательный множественного числа."
+        },
+        {
+          "word": "ту",
+          "meaning": "ту (женский род)",
+          "note": "Форма той: винительный падеж, единственное число."
+        },
+        {
+          "word": "тими",
+          "meaning": "теми",
+          "note": "Форма той: творительный падеж, множественное число."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=який&oldid=92042674#Ukrainian",
+      "forms": [
+        {
+          "word": "яке",
+          "meaning": "какое",
+          "note": "Форма який: средний род, именительный или винительный падеж."
+        },
+        {
+          "word": "яка",
+          "meaning": "какая",
+          "note": "Форма який: женский род, именительный падеж."
+        },
+        {
+          "word": "які",
+          "meaning": "какие",
+          "note": "Форма який: множественное число, именительный или неодушевлённый винительный падеж."
+        },
+        {
+          "word": "якого",
+          "meaning": "какого (мужской / средний род)",
+          "note": "Родительный падеж який; также одушевлённый винительный мужского рода."
+        },
+        {
+          "word": "якої",
+          "meaning": "какой (родительный падеж, женский род)",
+          "note": "Форма який: единственное число."
+        },
+        {
+          "word": "яких",
+          "meaning": "каких",
+          "note": "Родительный, местный или одушевлённый винительный падеж який, множественное число."
+        },
+        {
+          "word": "якому",
+          "meaning": "какому / каком",
+          "note": "Форма який: мужской или средний род, дательный или местный падеж."
+        },
+        {
+          "word": "якій",
+          "meaning": "какой (дательный / местный падеж)",
+          "note": "Форма який: женский род, единственное число."
+        },
+        {
+          "word": "яким",
+          "meaning": "каким (чем? / кому?)",
+          "note": "Форма який: творительный единственного или дательный множественного числа."
+        },
+        {
+          "word": "яку",
+          "meaning": "какую",
+          "note": "Форма який: женский род, винительный падеж."
+        },
+        {
+          "word": "якою",
+          "meaning": "какой (творительный падеж)",
+          "note": "Форма який: женский род, единственное число."
+        },
+        {
+          "word": "якими",
+          "meaning": "какими",
+          "note": "Форма який: творительный падеж, множественное число."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=весь&oldid=92485081#Ukrainian",
+      "forms": [
+        {
+          "word": "все",
+          "meaning": "всё (средний род)",
+          "note": "Форма весь: именительный или винительный падеж. Отличается от всі — все."
+        },
+        {
+          "word": "вся",
+          "meaning": "вся (женский род)",
+          "note": "Форма весь: именительный падеж, единственное число."
+        },
+        {
+          "word": "всі",
+          "meaning": "все (множественное число)",
+          "note": "Форма весь: именительный или неодушевлённый винительный падеж. Отличается от все — всё."
+        },
+        {
+          "word": "всієї",
+          "meaning": "всей (родительный падеж)",
+          "note": "Форма весь: женский род, единственное число."
+        },
+        {
+          "word": "всіх",
+          "meaning": "всех",
+          "note": "Родительный, местный или одушевлённый винительный падеж весь, множественное число."
+        },
+        {
+          "word": "всьому",
+          "meaning": "всему / всём",
+          "note": "Форма весь: мужской или средний род, дательный или местный падеж."
+        },
+        {
+          "word": "всій",
+          "meaning": "всей (дательный / местный падеж)",
+          "note": "Форма весь: женский род, единственное число."
+        },
+        {
+          "word": "всім",
+          "meaning": "всем / всём",
+          "note": "Дательный множественного или творительный единственного числа весь; также местный единственного."
+        },
+        {
+          "word": "всю",
+          "meaning": "всю (женский род)",
+          "note": "Форма весь: винительный падеж, единственное число."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=у&oldid=95360805#Ukrainian",
+      "forms": [
+        {
+          "word": "у",
+          "meaning": "в; у (предлог, вариант в)",
+          "note": "Предлог у может указывать на место с местным падежом, направление с винительным или принадлежность с родительным. В значении «в» чередуется с в для удобства произношения."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=по&oldid=93035075#Ukrainian",
+      "forms": [
+        {
+          "word": "по",
+          "meaning": "по; после (предлог)",
+          "note": "Выражает движение по поверхности, распределение или последовательность. В литературном украинском по употребляется с местным или винительным падежом, а не с дательным по русскому образцу."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=ж&oldid=95451165#Ukrainian",
+      "forms": [
+        {
+          "word": "ж",
+          "meaning": "же (краткая усилительная частица)",
+          "note": "Усиливает или подчёркивает сказанное. Более полный вариант — же; это частица, а не название буквы."
+        },
+        {
+          "word": "же",
+          "meaning": "же (полная усилительная частица)",
+          "note": "Вариант частицы ж. Оба написания передают усиление, но здесь отрабатывается полная форма."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=просто&oldid=93037470#Ukrainian",
+      "forms": [
+        {
+          "word": "просто",
+          "meaning": "просто; всего лишь",
+          "note": "Наречие со значением «просто», «лишь». Здесь отрабатывается наречие, а не форма прилагательного простий."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=через&oldid=95669925#Ukrainian",
+      "forms": [
+        {
+          "word": "через",
+          "meaning": "через; из-за",
+          "note": "Предлог с винительным падежом. Может обозначать пересечение, путь, промежуток времени или причину; перевод выбирается по контексту."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=би&oldid=94765041#Ukrainian",
+      "forms": [
+        {
+          "word": "б",
+          "meaning": "бы (краткая форма после гласной)",
+          "note": "Частица условного наклонения; после гласной используется краткий вариант б. Это отдельное слово, а не часть глагола."
+        },
+        {
+          "word": "би",
+          "meaning": "бы (полная форма после согласной)",
+          "note": "Частица условного наклонения; после согласной используется би. Краткий вариант после гласной — б."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=при&oldid=93583008#Ukrainian",
+      "forms": [
+        {
+          "word": "при",
+          "meaning": "при; возле (предлог)",
+          "note": "Предлог с местным падежом. Может обозначать близость, присутствие, время или условие действия. Здесь не отрабатывается совпадающая форма глагола перти."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=з&oldid=93432083#Ukrainian",
+      "forms": [
+        {
+          "word": "зі",
+          "meaning": "с; из (вариант з перед сочетанием согласных)",
+          "note": "Вариант предлога з, в том числе перед мною и Львова. С родительным падежом выражает исходную точку, с творительным — совместность."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=щодо&oldid=91995764#Ukrainian",
+      "forms": [
+        {
+          "word": "щодо",
+          "meaning": "относительно; касательно",
+          "note": "Предлог с родительным падежом: указывает, о ком или о чём идёт речь."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=лише&oldid=89645069#Ukrainian",
+      "forms": [
+        {
+          "word": "лише",
+          "meaning": "лишь; только (синоним тільки)",
+          "note": "Наречие, ограничивающее значение: «только», «всего лишь». Близкий синоним — тільки."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=саме&oldid=85431037#Ukrainian",
+      "forms": [
+        {
+          "word": "саме",
+          "meaning": "именно; как раз",
+          "note": "Здесь наречие или усилительная частица со значением «именно», «точно», «как раз». Не путайте с совпадающими формами местоимений сам и самий."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=поки&oldid=92002111#Ukrainian",
+      "forms": [
+        {
+          "word": "поки",
+          "meaning": "пока; до тех пор пока",
+          "note": "Может быть наречием времени («пока, на данный момент») или союзом («пока, до тех пор пока»)."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=над&oldid=94488209#Ukrainian",
+      "forms": [
+        {
+          "word": "над",
+          "meaning": "над (выше чего-либо)",
+          "note": "В основном пространственном значении употребляется с творительным падежом. Здесь отрабатывается значение «над, выше», а не редкие сравнительные употребления."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=перед&oldid=93035011#Ukrainian",
+      "forms": [
+        {
+          "word": "перед",
+          "meaning": "перед (предлог места или времени)",
+          "note": "Предлог с творительным падежом. Обозначает положение перед чем-либо или время до события; не существительное «передняя часть»."
+        }
+      ]
+    }
+  ],
+  "es": [
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=estar&oldid=95630668#Spanish",
+      "forms": [
+        {
+          "word": "estás",
+          "meaning": "you are (state or location; informal singular)",
+          "note": "Present tense of estar with tú."
+        },
+        {
+          "word": "está",
+          "meaning": "he / she is (state or location)",
+          "note": "Present tense of estar; also used with usted."
+        },
+        {
+          "word": "estamos",
+          "meaning": "we are (state or location)",
+          "note": "Present tense of estar with nosotros or nosotras."
+        },
+        {
+          "word": "están",
+          "meaning": "they are (state or location)",
+          "note": "Present tense of estar; also used with ustedes."
+        },
+        {
+          "word": "estaba",
+          "meaning": "I / he / she was (state or location; imperfect)",
+          "note": "Imperfect of estar: an ongoing or background situation."
+        },
+        {
+          "word": "estaban",
+          "meaning": "they were (state or location; imperfect)",
+          "note": "Imperfect of estar; also used with ustedes."
+        },
+        {
+          "word": "estuve",
+          "meaning": "I was (state or location; completed period)",
+          "note": "Preterite of estar with yo."
+        },
+        {
+          "word": "estuvo",
+          "meaning": "he / she was (state or location; completed period)",
+          "note": "Preterite of estar; also used with usted."
+        },
+        {
+          "word": "estuvieron",
+          "meaning": "they were (state or location; completed period)",
+          "note": "Preterite of estar; also used with ustedes."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=tener&oldid=95606393#Spanish",
+      "forms": [
+        {
+          "word": "tienes",
+          "meaning": "you have (possession; informal singular)",
+          "note": "Present tense of tener with tú."
+        },
+        {
+          "word": "tiene",
+          "meaning": "he / she has (possession)",
+          "note": "Present tense of tener; also used with usted."
+        },
+        {
+          "word": "tenemos",
+          "meaning": "we have (possession)",
+          "note": "Present tense of tener with nosotros or nosotras."
+        },
+        {
+          "word": "tienen",
+          "meaning": "they have (possession)",
+          "note": "Present tense of tener; also used with ustedes."
+        },
+        {
+          "word": "tenía",
+          "meaning": "I / he / she had (possession; imperfect)",
+          "note": "Imperfect of tener: an ongoing or background situation."
+        },
+        {
+          "word": "tenían",
+          "meaning": "they had (possession; imperfect)",
+          "note": "Imperfect of tener; also used with ustedes."
+        },
+        {
+          "word": "tuve",
+          "meaning": "I had (possession; completed period)",
+          "note": "Preterite of tener with yo."
+        },
+        {
+          "word": "tuvo",
+          "meaning": "he / she had (possession; completed period)",
+          "note": "Preterite of tener; also used with usted."
+        },
+        {
+          "word": "tuvieron",
+          "meaning": "they had (possession; completed period)",
+          "note": "Preterite of tener; also used with ustedes."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=haber&oldid=95373007#Spanish",
+      "forms": [
+        {
+          "word": "has",
+          "meaning": "you have (auxiliary; informal singular)",
+          "note": "Present tense of haber with tú; followed by a past participle."
+        },
+        {
+          "word": "ha",
+          "meaning": "he / she has (auxiliary)",
+          "note": "Present tense of haber; followed by a past participle, not a possession."
+        },
+        {
+          "word": "hemos",
+          "meaning": "we have (auxiliary)",
+          "note": "Present tense of haber with nosotros or nosotras."
+        },
+        {
+          "word": "han",
+          "meaning": "they have (auxiliary)",
+          "note": "Present tense of haber; also used with ustedes."
+        },
+        {
+          "word": "habían",
+          "meaning": "they had (auxiliary)",
+          "note": "Imperfect of haber; followed by a past participle."
+        },
+        {
+          "word": "hubo",
+          "meaning": "there was / there were (completed event)",
+          "note": "Impersonal preterite of haber; the singular form is used for existence."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=ser&oldid=95566873#Spanish",
+      "forms": [
+        {
+          "word": "soy",
+          "meaning": "I am (identity or characteristic)",
+          "note": "Present tense of ser with yo."
+        },
+        {
+          "word": "somos",
+          "meaning": "we are (identity or characteristic)",
+          "note": "Present tense of ser with nosotros or nosotras."
+        },
+        {
+          "word": "eran",
+          "meaning": "they were (identity or characteristic; imperfect)",
+          "note": "Imperfect of ser; also used with ustedes."
+        },
+        {
+          "word": "fui",
+          "meaning": "I was (identity or event; preterite)",
+          "note": "Preterite of ser. The same spelling can also mean I went."
+        },
+        {
+          "word": "fue",
+          "meaning": "he / she was (identity or event; preterite)",
+          "note": "Preterite of ser. The same spelling can also mean he or she went."
+        },
+        {
+          "word": "fuimos",
+          "meaning": "we were (identity or event; preterite)",
+          "note": "Preterite of ser. The same spelling can also mean we went."
+        },
+        {
+          "word": "fueron",
+          "meaning": "they were (identity or event; preterite)",
+          "note": "Preterite of ser. The same spelling can also mean they went."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=su&oldid=95434922#Spanish",
+      "forms": [
+        {
+          "word": "su",
+          "meaning": "his / her / its / their (before a singular noun)",
+          "note": "Also means your with usted or ustedes. Use sus before a plural noun."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=este&oldid=95746404#Spanish",
+      "forms": [
+        {
+          "word": "esta",
+          "meaning": "this (feminine singular)",
+          "note": "Use with a nearby feminine noun. Unlike the verb está, it has no accent."
+        },
+        {
+          "word": "estos",
+          "meaning": "these (masculine plural)",
+          "note": "Plural of este; used with masculine nouns or a mixed group."
+        },
+        {
+          "word": "estas",
+          "meaning": "these (feminine plural)",
+          "note": "Plural of esta; used with feminine nouns."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=ese&oldid=93801822#Spanish",
+      "forms": [
+        {
+          "word": "esa",
+          "meaning": "that (feminine singular)",
+          "note": "Feminine form of ese; points to something less near the speaker."
+        },
+        {
+          "word": "esos",
+          "meaning": "those (masculine plural)",
+          "note": "Plural of ese; used with masculine nouns or a mixed group."
+        },
+        {
+          "word": "esas",
+          "meaning": "those (feminine plural)",
+          "note": "Plural of esa; used with feminine nouns."
+        },
+        {
+          "word": "eso",
+          "meaning": "that (an idea or unspecified thing)",
+          "note": "Neuter pronoun; stands alone rather than directly before a noun."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=todo&oldid=95804041#Spanish",
+      "forms": [
+        {
+          "word": "todos",
+          "meaning": "all / everyone (masculine plural)",
+          "note": "Plural of todo; used for masculine nouns or a mixed group."
+        },
+        {
+          "word": "todas",
+          "meaning": "all (feminine plural)",
+          "note": "Plural of toda; used for feminine nouns or an all-female group."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=año&oldid=93767441#Spanish",
+      "forms": [
+        {
+          "word": "años",
+          "meaning": "years",
+          "note": "Plural of año. Keep ñ distinct from n. Spanish expresses age with tener and años."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=o&oldid=95738815#Spanish",
+      "forms": [
+        {
+          "word": "o",
+          "meaning": "or",
+          "note": "Connects alternatives. It becomes u before a word beginning with an o sound."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=e&oldid=95738121#Spanish",
+      "forms": [
+        {
+          "word": "e",
+          "meaning": "and (before an i vowel sound)",
+          "note": "Used instead of y before the vowel sound i, including words beginning with silent h."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=poder&oldid=95709307#Spanish",
+      "forms": [
+        {
+          "word": "pueden",
+          "meaning": "they / you (plural) can",
+          "note": "Present: ellos/ellas/ustedes."
+        },
+        {
+          "word": "podemos",
+          "meaning": "we can",
+          "note": "Present: nosotros/nosotras."
+        },
+        {
+          "word": "puedes",
+          "meaning": "you can (tú)",
+          "note": "Present, informal singular."
+        },
+        {
+          "word": "podría",
+          "meaning": "I / he / she could (conditional)",
+          "note": "Conditional of poder; also usted."
+        },
+        {
+          "word": "pueda",
+          "meaning": "that I / he / she can (subjunctive)",
+          "note": "Present subjunctive; also usted."
+        },
+        {
+          "word": "podía",
+          "meaning": "I / he / she could (ongoing past)",
+          "note": "Imperfect of poder; also usted."
+        },
+        {
+          "word": "pudo",
+          "meaning": "he / she managed to (completed past)",
+          "note": "Preterite of poder; also usted."
+        },
+        {
+          "word": "puedan",
+          "meaning": "that they / you (plural) can",
+          "note": "Present subjunctive: ellos/ellas/ustedes."
+        },
+        {
+          "word": "podrá",
+          "meaning": "he / she will be able to",
+          "note": "Future of poder; also usted."
+        },
+        {
+          "word": "podrían",
+          "meaning": "they / you (plural) could (conditional)",
+          "note": "Conditional: ellos/ellas/ustedes."
+        },
+        {
+          "word": "podido",
+          "meaning": "been able to (past participle)",
+          "note": "Participle of poder; used with haber."
+        },
+        {
+          "word": "pudiera",
+          "meaning": "if I / he / she could (subjunctive)",
+          "note": "Imperfect subjunctive; also usted."
+        },
+        {
+          "word": "pude",
+          "meaning": "I managed to (completed past)",
+          "note": "Preterite of poder: yo."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=ir&oldid=95498507#Spanish",
+      "forms": [
+        {
+          "word": "voy",
+          "meaning": "I go / am going",
+          "note": "Present of ir: yo."
+        },
+        {
+          "word": "vas",
+          "meaning": "you go / are going (tú)",
+          "note": "Present of ir, informal singular."
+        },
+        {
+          "word": "iba",
+          "meaning": "I / he / she was going",
+          "note": "Imperfect of ir; also usted."
+        },
+        {
+          "word": "vayan",
+          "meaning": "go! (you plural, ustedes)",
+          "note": "Affirmative command; also present subjunctive."
+        },
+        {
+          "word": "iban",
+          "meaning": "they / you (plural) were going",
+          "note": "Imperfect of ir: ellos/ellas/ustedes."
+        },
+        {
+          "word": "vayas",
+          "meaning": "that you go (tú, subjunctive)",
+          "note": "Present subjunctive of ir."
+        },
+        {
+          "word": "irán",
+          "meaning": "they / you (plural) will go",
+          "note": "Future of ir: ellos/ellas/ustedes."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=decir&oldid=95667438#Spanish",
+      "forms": [
+        {
+          "word": "dice",
+          "meaning": "he / she says",
+          "note": "Present of decir; also usted."
+        },
+        {
+          "word": "dijo",
+          "meaning": "he / she said (completed past)",
+          "note": "Preterite of decir; also usted."
+        },
+        {
+          "word": "dicen",
+          "meaning": "they / you (plural) say",
+          "note": "Present of decir: ellos/ellas/ustedes."
+        },
+        {
+          "word": "diciendo",
+          "meaning": "saying (gerund)",
+          "note": "Gerund of decir."
+        },
+        {
+          "word": "decía",
+          "meaning": "I / he / she used to say",
+          "note": "Imperfect of decir; also usted."
+        },
+        {
+          "word": "dices",
+          "meaning": "you say (tú)",
+          "note": "Present of decir, informal singular."
+        },
+        {
+          "word": "dijeron",
+          "meaning": "they / you (plural) said",
+          "note": "Preterite of decir: ellos/ellas/ustedes."
+        },
+        {
+          "word": "diría",
+          "meaning": "I / he / she would say",
+          "note": "Conditional of decir; also usted."
+        },
+        {
+          "word": "digas",
+          "meaning": "that you say (tú, subjunctive)",
+          "note": "Present subjunctive of decir."
+        },
+        {
+          "word": "digan",
+          "meaning": "say! (you plural, ustedes)",
+          "note": "Affirmative command; also present subjunctive."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=hacer&oldid=95668200#Spanish",
+      "forms": [
+        {
+          "word": "hizo",
+          "meaning": "he / she did or made",
+          "note": "Hacer: preterite; also usted."
+        },
+        {
+          "word": "haciendo",
+          "meaning": "doing / making (gerund)",
+          "note": "Gerund of hacer."
+        },
+        {
+          "word": "hacen",
+          "meaning": "they / you (plural) do or make",
+          "note": "Hacer: present, ellos/ellas/ustedes."
+        },
+        {
+          "word": "haga",
+          "meaning": "do / make! (usted)",
+          "note": "Formal singular command; also subjunctive."
+        },
+        {
+          "word": "hago",
+          "meaning": "I do / make",
+          "note": "Hacer: present, yo."
+        },
+        {
+          "word": "haces",
+          "meaning": "you do / make (tú)",
+          "note": "Hacer: present, informal singular."
+        },
+        {
+          "word": "hicieron",
+          "meaning": "they / you (plural) did or made",
+          "note": "Hacer: preterite, ellos/ellas/ustedes."
+        },
+        {
+          "word": "hice",
+          "meaning": "I did / made",
+          "note": "Hacer: preterite, yo."
+        },
+        {
+          "word": "hacía",
+          "meaning": "I / he / she used to do",
+          "note": "Hacer: imperfect; also usted."
+        },
+        {
+          "word": "hacemos",
+          "meaning": "we do / make",
+          "note": "Hacer: present, nosotros/nosotras."
+        },
+        {
+          "word": "hagan",
+          "meaning": "do / make! (ustedes)",
+          "note": "Plural command; also present subjunctive."
+        },
+        {
+          "word": "hará",
+          "meaning": "he / she will do or make",
+          "note": "Hacer: future; also usted."
+        },
+        {
+          "word": "hagas",
+          "meaning": "that you do / make (tú)",
+          "note": "Hacer: present subjunctive."
+        },
+        {
+          "word": "haría",
+          "meaning": "I / he / she would do",
+          "note": "Hacer: conditional; also usted."
+        },
+        {
+          "word": "hiciste",
+          "meaning": "you did / made (tú)",
+          "note": "Hacer: preterite, informal singular."
+        },
+        {
+          "word": "haz",
+          "meaning": "do / make! (tú)",
+          "note": "Hacer: informal singular affirmative command."
+        }
+      ]
+    }
+  ],
+  "ka": [
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=არის&oldid=88173551#Georgian",
+      "frequencyLemma": "ყოფნა",
+      "forms": [
+        {
+          "word": "ვარ",
+          "meaning": "I am",
+          "note": "Present form of ყოფნა (be), used with მე."
+        },
+        {
+          "word": "ხარ",
+          "meaning": "you are (singular)",
+          "note": "Present form of ყოფნა (be), used with შენ."
+        },
+        {
+          "word": "არის",
+          "meaning": "he / she / it is",
+          "note": "Present third-person singular form of ყოფნა (be). Georgian does not distinguish grammatical gender."
+        },
+        {
+          "word": "ვართ",
+          "meaning": "we are",
+          "note": "Present form of ყოფნა (be), used with ჩვენ."
+        },
+        {
+          "word": "ხართ",
+          "meaning": "you are (plural / polite)",
+          "note": "Present form of ყოფნა (be), used with თქვენ."
+        },
+        {
+          "word": "არიან",
+          "meaning": "they are",
+          "note": "Present third-person plural form of ყოფნა (be), used with ისინი."
+        },
+        {
+          "word": "ვიყავი",
+          "meaning": "I was",
+          "note": "Past (aorist) first-person singular form of ყოფნა (be)."
+        },
+        {
+          "word": "იყო",
+          "meaning": "he / she / it was",
+          "note": "Past (aorist) third-person singular form of ყოფნა (be)."
+        },
+        {
+          "word": "ვიქნები",
+          "meaning": "I will be",
+          "note": "Future first-person singular form of ყოფნა (be)."
+        },
+        {
+          "word": "იქნება",
+          "meaning": "he / she / it will be",
+          "note": "Future third-person singular form of ყოფნა (be)."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=აქვს&oldid=88272220#Georgian",
+      "frequencyLemma": "მაქვს",
+      "forms": [
+        {
+          "word": "გაქვს",
+          "meaning": "you have (a thing; singular)",
+          "note": "Present form of ქონა (have), with შენ as the possessor. Used for inanimate possessions."
+        },
+        {
+          "word": "აქვს",
+          "meaning": "he / she has (a thing)",
+          "note": "Present third-person singular form of ქონა (have), used for inanimate possessions."
+        },
+        {
+          "word": "გვაქვს",
+          "meaning": "we have (a thing)",
+          "note": "Present first-person plural form of ქონა (have), used for inanimate possessions."
+        },
+        {
+          "word": "გაქვთ",
+          "meaning": "you have (a thing; plural / polite)",
+          "note": "Present second-person plural form of ქონა (have), with თქვენ as the possessor."
+        },
+        {
+          "word": "აქვთ",
+          "meaning": "they have (a thing)",
+          "note": "Present third-person plural form of ქონა (have), used for inanimate possessions."
+        }
+      ]
+    },
+    {
+      "source": "https://en.wiktionary.org/w/index.php?title=უნდა&oldid=88276223#Georgian",
+      "frequencyLemma": "მინდა",
+      "forms": [
+        {
+          "word": "გინდა",
+          "meaning": "you want (singular)",
+          "note": "Present second-person singular form of ნდომა (want), with შენ as the experiencer."
+        },
+        {
+          "word": "გვინდა",
+          "meaning": "we want",
+          "note": "Present first-person plural form of ნდომა (want)."
+        },
+        {
+          "word": "გინდათ",
+          "meaning": "you want (plural / polite)",
+          "note": "Present second-person plural form of ნდომა (want), with თქვენ as the experiencer."
+        },
+        {
+          "word": "უნდათ",
+          "meaning": "they want",
+          "note": "Present third-person plural form of ნდომა (want)."
+        },
+        {
+          "word": "მინდოდა",
+          "meaning": "I wanted",
+          "note": "Imperfect first-person singular form of ნდომა (want)."
+        },
+        {
+          "word": "უნდოდა",
+          "meaning": "he / she wanted",
+          "note": "Imperfect third-person singular form of ნდომა (want)."
+        }
+      ]
+    }
+  ]
+}

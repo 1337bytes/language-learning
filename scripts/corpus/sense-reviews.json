@@ -1,0 +1,227 @@
+{
+  "es": [
+    {
+      "id": "es-senses-2026-11-21",
+      "reason": "Restore useful verb/beverage readings to two homographs while retaining earlier standalone senses and all answer identities. Correct the gloss only in explicitly reviewed sentence contexts.",
+      "changes": [
+        {
+          "entryId": "es-lex-98aa667548255288",
+          "word": "son",
+          "modes": [
+            "word"
+          ],
+          "before": {
+            "meaning": "tone (pleasant sound)",
+            "note": "Dictionary meaning; the translation depends on context."
+          },
+          "after": {
+            "meaning": "they are (from ser); tone / sound (noun)",
+            "note": "Son is the present plural form of ser, used with ellos, ellas or ustedes. As a noun, it can also mean a tone or sound."
+          },
+          "source": "https://en.wiktionary.org/w/index.php?title=son&oldid=95717321#Spanish"
+        },
+        {
+          "entryId": "es-lex-850f7dc43910ff89",
+          "word": "café",
+          "modes": [
+            "word"
+          ],
+          "before": {
+            "meaning": "brown",
+            "note": "Dictionary meaning; the translation depends on context."
+          },
+          "after": {
+            "meaning": "coffee; brown (color)",
+            "note": "Café is a masculine noun for coffee. It can also describe the color brown; the sentence context determines the sense."
+          },
+          "source": "https://en.wiktionary.org/w/index.php?title=café&oldid=95611586#Spanish"
+        },
+        {
+          "entryId": "es-tatoeba-1898722",
+          "word": "son",
+          "modes": [
+            "cloze",
+            "sentence"
+          ],
+          "before": {
+            "meaning": "tone (pleasant sound)",
+            "note": "Direct translation from Tatoeba."
+          },
+          "after": {
+            "meaning": "they are (from ser)",
+            "note": "Here son is a form of ser: they are. The noun meaning tone or sound does not fit this sentence."
+          },
+          "source": "https://en.wiktionary.org/w/index.php?title=son&oldid=95717321#Spanish"
+        },
+        {
+          "entryId": "es-tatoeba-1991789",
+          "word": "café",
+          "modes": [
+            "cloze",
+            "sentence"
+          ],
+          "before": {
+            "meaning": "brown",
+            "note": "Direct translation from Tatoeba."
+          },
+          "after": {
+            "meaning": "coffee",
+            "note": "Here café means coffee, the drink. The color meaning brown does not fit this sentence."
+          },
+          "source": "https://en.wiktionary.org/w/index.php?title=café&oldid=95611586#Spanish"
+        },
+        {
+          "entryId": "es-tatoeba-1640101",
+          "word": "son",
+          "modes": [
+            "cloze",
+            "sentence"
+          ],
+          "before": {
+            "meaning": "tone (pleasant sound)",
+            "note": "Direct translation from Tatoeba."
+          },
+          "after": {
+            "meaning": "they are (from ser)",
+            "note": "Here son is a form of ser: they are. The noun meaning tone or sound does not fit this sentence."
+          },
+          "source": "https://en.wiktionary.org/w/index.php?title=son&oldid=95717321#Spanish"
+        }
+      ]
+    },
+    {
+      "id": "es-common-verbs-2026-11-21",
+      "reason": "Add common verb readings to existing homographs while retaining earlier senses, stable answers and review identities. Word-form frequency ranks do not claim sense-specific frequency.",
+      "changes": [
+        {
+          "entryId": "es-lex-c621fb0dd8682055",
+          "word": "puede",
+          "modes": [
+            "word"
+          ],
+          "before": {
+            "meaning": "it's possible, maybe",
+            "note": "Dictionary meaning; the translation depends on context."
+          },
+          "after": {
+            "meaning": "he / she can; maybe",
+            "note": "Poder: present, also usted. The earlier possibility reading remains."
+          },
+          "source": "https://en.wiktionary.org/w/index.php?title=poder&oldid=95709307#Spanish"
+        },
+        {
+          "entryId": "es-lex-198dea392afc21d0",
+          "word": "va",
+          "modes": [
+            "word"
+          ],
+          "before": {
+            "meaning": "okay",
+            "note": "Dictionary meaning; the translation depends on context."
+          },
+          "after": {
+            "meaning": "he / she goes; okay",
+            "note": "Ir: present, also usted. The earlier agreement reading remains."
+          },
+          "source": "https://en.wiktionary.org/w/index.php?title=ir&oldid=95498507#Spanish"
+        },
+        {
+          "entryId": "es-lex-970b1897af0abab6",
+          "word": "van",
+          "modes": [
+            "word"
+          ],
+          "before": {
+            "meaning": "van (vehicle)",
+            "note": "Dictionary meaning; the translation depends on context."
+          },
+          "after": {
+            "meaning": "they / you (plural) go; van (vehicle)",
+            "note": "Ir: present, ellos/ellas/ustedes. The earlier noun reading remains."
+          },
+          "source": "https://en.wiktionary.org/w/index.php?title=ir&oldid=95498507#Spanish"
+        },
+        {
+          "entryId": "es-lex-0bd7668e295e0f4f",
+          "word": "ido",
+          "modes": [
+            "word"
+          ],
+          "before": {
+            "meaning": "away with the fairies; absent-minded",
+            "note": "Dictionary meaning; the translation depends on context."
+          },
+          "after": {
+            "meaning": "gone (past participle); absent-minded",
+            "note": "Participle of ir. The earlier adjective reading remains."
+          },
+          "source": "https://en.wiktionary.org/w/index.php?title=ir&oldid=95498507#Spanish"
+        },
+        {
+          "entryId": "es-lex-123c6584bd1c8a7d",
+          "word": "digo",
+          "modes": [
+            "word"
+          ],
+          "before": {
+            "meaning": "I mean; used to explain or correct a previous utterance",
+            "note": "Dictionary meaning; the translation depends on context."
+          },
+          "after": {
+            "meaning": "I say; I mean",
+            "note": "Decir: present, yo. Can also clarify a previous statement."
+          },
+          "source": "https://en.wiktionary.org/w/index.php?title=decir&oldid=95667438#Spanish"
+        },
+        {
+          "entryId": "es-lex-98d3cd1fefd7a565",
+          "word": "dije",
+          "modes": [
+            "word"
+          ],
+          "before": {
+            "meaning": "adorns, locket",
+            "note": "Dictionary meaning; the translation depends on context."
+          },
+          "after": {
+            "meaning": "I said; adornment / locket (noun)",
+            "note": "Decir: preterite, yo. The earlier noun reading remains."
+          },
+          "source": "https://en.wiktionary.org/w/index.php?title=decir&oldid=95667438#Spanish"
+        },
+        {
+          "entryId": "es-lex-a854d878233957c1",
+          "word": "diga",
+          "modes": [
+            "word"
+          ],
+          "before": {
+            "meaning": "way to say hello on the telephone",
+            "note": "Dictionary meaning; the translation depends on context."
+          },
+          "after": {
+            "meaning": "say! (usted); hello (on telephone)",
+            "note": "Formal singular command of decir; also subjunctive. The telephone greeting remains."
+          },
+          "source": "https://en.wiktionary.org/w/index.php?title=decir&oldid=95667438#Spanish"
+        },
+        {
+          "entryId": "es-lex-bdef2a7f659a324e",
+          "word": "hace",
+          "modes": [
+            "word"
+          ],
+          "before": {
+            "meaning": "ago (Note: unlike in English, hace precedes the number.)",
+            "note": "Dictionary meaning; the translation depends on context."
+          },
+          "after": {
+            "meaning": "he / she does or makes; ago",
+            "note": "Hacer: present, also usted. In time expressions, hace precedes the duration."
+          },
+          "source": "https://en.wiktionary.org/w/index.php?title=hacer&oldid=95668200#Spanish"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+import type { Course, Entry } from '../lib/types'
+import corpus from './corpus/ka.json'
+import { expandEntries } from './expand'
+
+// Original beginner examples. Curated order, not a corpus frequency ranking.
+const rows: [string, string, string, string, string][] = [
+  ['მე', 'I', 'მე აქ ვარ.', 'I am here.', 'მე is the first-person singular pronoun.'],
+  ['შენ', 'you (informal singular)', 'შენ აქ ხარ.', 'You are here.', 'შენ addresses one person informally.'],
+  ['ის', 'he / she / it', 'ის აქ არის.', 'He or she is here.', 'Georgian does not distinguish he and she in this pronoun.'],
+  ['ჩვენ', 'we', 'ჩვენ აქ ვართ.', 'We are here.', 'ვართ is the form of “be” used with ჩვენ.'],
+  ['თქვენ', 'you (plural or polite)', 'თქვენ აქ ხართ.', 'You are here. (plural or polite)', 'თქვენ can address several people or one person politely.'],
+  ['ისინი', 'they', 'ისინი აქ არიან.', 'They are here.', 'არიან is the form of “be” used with ისინი.'],
+  ['ეს', 'this', 'ეს ჩემი სახლია.', 'This is my house.', 'ეს points to something near the speaker.'],
+  ['და', 'and', 'მე და შენ.', 'You and I.', 'და connects words and ideas.'],
+  ['არ', 'not', 'არ მინდა.', 'I do not want it.', 'არ negates the verb that follows.'],
+  ['კი', 'yes', 'კი, აქ ვარ.', 'Yes, I am here.', 'კი is a common affirmative response.'],
+  ['არა', 'no', 'არა, არ მინდა.', 'No, I do not want it.', 'არა is a negative answer; არ negates a verb.'],
+  ['მაგრამ', 'but', 'მინდა, მაგრამ არ მაქვს.', 'I want it, but I do not have it.', 'მაგრამ introduces a contrast.'],
+  ['აქ', 'here', 'აქ ვარ.', 'I am here.', 'The subject pronoun can be omitted.'],
+  ['იქ', 'there', 'ის იქ არის.', 'He or she is there.', 'იქ refers to a place away from the speaker.'],
+  ['სად', 'where', 'სად არის წყალი?', 'Where is the water?', 'სად asks about a location.'],
+  ['რა', 'what', 'რა არის ეს?', 'What is this?', 'რა asks about a thing.'],
+  ['ვინ', 'who', 'ვინ არის ის?', 'Who is that person?', 'ვინ asks about a person.'],
+  ['ახლა', 'now', 'ახლა აქ ვარ.', 'I am here now.', 'ახლა refers to the present moment.'],
+  ['დღეს', 'today', 'დღეს სახლში ვარ.', 'I am at home today.', 'სახლში means “in the house” or “at home.”'],
+  ['ხვალ', 'tomorrow', 'ხვალ აქ ვიქნები.', 'I will be here tomorrow.', 'ვიქნები means “I will be.”'],
+  ['კარგად', 'well', 'კარგად ვარ.', 'I am well.', 'კარგად is an adverb.'],
+  ['მადლობა', 'thank you / thanks', 'დიდი მადლობა.', 'Thank you very much.', 'დიდი მადლობა literally means “big thanks.”'],
+  ['გამარჯობა', 'hello', 'გამარჯობა, ნინო.', 'Hello, Nino.', 'A common greeting. Georgian has its own alphabet.'],
+  ['წყალი', 'water', 'წყალი მინდა.', 'I want water.', 'Georgian has no articles equivalent to “a” or “the.”'],
+  ['პური', 'bread', 'პური მინდა.', 'I want bread.', 'The object can precede the verb.'],
+  ['წიგნი', 'book', 'წიგნი მაქვს.', 'I have a book.', 'მაქვს expresses possession of a thing.'],
+  ['მეგობარი', 'friend', 'მე მყავს მეგობარი.', 'I have a friend.', 'Use მყავს for having a person or animal.'],
+  ['დრო', 'time', 'დრო მაქვს.', 'I have time.', 'დრო refers to time.'],
+  ['სახლი', 'house / home', 'ეს არის ჩემი სახლი.', 'This is my house.', 'ჩემი means “my.”'],
+  ['ჩაი', 'tea', 'ჩაი მინდა.', 'I want tea.', 'ჩაი is the noun “tea.”'],
+  ['ყავა', 'coffee', 'ყავა მინდა.', 'I want coffee.', 'ყ and ქ are different Georgian letters and sounds.'],
+  ['მინდა', 'I want', 'მე მინდა წყალი.', 'I want water.', 'მინდა expresses wanting something.'],
+  ['მაქვს', 'I have (a thing)', 'მე მაქვს დრო.', 'I have time.', 'For a person or animal, use მყავს instead.'],
+  ['არის', 'is', 'ეს არის წყალი.', 'This is water.', 'არის is a third-person singular form of “be.”'],
+  ['ვარ', 'I am', 'მე ვარ აქ.', 'I am here.', 'ვარ is used with the first-person singular.'],
+  ['ხარ', 'you are (informal singular)', 'შენ ხარ აქ.', 'You are here.', 'ხარ is used with შენ.'],
+  ['ერთი', 'one', 'ერთი წიგნი მაქვს.', 'I have one book.', 'After a numeral, the noun normally stays singular.'],
+  ['ორი', 'two', 'ორი წიგნი მაქვს.', 'I have two books.', 'წიგნი stays singular after ორი.'],
+  ['კარგი', 'good', 'ეს კარგი წიგნია.', 'This is a good book.', 'წიგნია combines “book” with a short form of “is.”'],
+  ['დიდი', 'big / large', 'ეს დიდი სახლია.', 'This is a big house.', 'სახლია combines “house” with a short form of “is.”'],
+]
+
+export const georgian: Course = {
+  schemaVersion: 1, id: 'en-ka-foundations', title: 'Georgian foundations',
+  source: { code: 'en', name: 'English' }, target: { code: 'ka', name: 'Georgian' },
+  description: 'Everyday Georgian words and short sentences, with English translations and notes.',
+  attribution: 'Original Lilt beginner examples · CC0-1.0. Expanded words and ranks: EasyGeorgian Research (Lasse N. and Tamar N.), Spoken Georgian Frequency List v2026.07, CC BY 4.0. Selected verb forms: English Wiktionary contributors, CC BY-SA 4.0; family-based ordering is disclosed per entry. Sentences: Tatoeba contributors, CC BY 2.0 FR / CC0; individual credits in each entry.',
+  entries: expandEntries(rows.map(([word, meaning, sentence, translation, note], index) => ({ id: `ka-${index + 1}`, word, meaning, sentence, translation, note })), corpus as Entry[]),
+}

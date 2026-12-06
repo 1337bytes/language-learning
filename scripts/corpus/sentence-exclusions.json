@@ -1,0 +1,41 @@
+{
+  "uk": {
+    "targetIds": {
+      "11906004": "Profane complaint is unsuitable for the everyday beginner selection; excluded before publication.",
+      "11906013": "Profane complaint is unsuitable for the everyday beginner selection; excluded before publication.",
+      "10895439": "Sexual-violence example is unsuitable for the everyday beginner selection.",
+      "10138041": "Malformed Ukrainian alternative: В якому міста воні живе? has incorrect case agreement and a misspelled pronoun."
+    },
+    "translationIds": {
+      "9955922": "Russian source prompt is malformed: duplicated subject/dative construction."
+    },
+    "retiredEntries": {
+      "uk-tatoeba-10138041": {
+        "expected": {
+          "word": "в",
+          "sentence": "В якому міста воні живе?",
+          "translation": "В каком городе она живёт?",
+          "modes": [
+            "cloze",
+            "sentence"
+          ]
+        },
+        "reason": "Retired after review: incorrect case agreement and a misspelled pronoun. Use the separately scheduled valid sentence uk-tatoeba-10138042."
+      }
+    }
+  },
+  "es": {
+    "targetIds": {
+      "4462081": "Awkward imperfect rendering of an almost-completed utterance; defer this pair until its tense and recall prompt are reviewed. Excluded before publication.",
+      "1685710": "Pair changes the subject: Spanish says I was fine, but the English prompt says It was fine.",
+      "1015139": "Dialogue prompt changes these to those and expands the response; unsuitable for a precise beginner recall card.",
+      "2258660": "Region-specific greeting paired with a loose English paraphrase; defer until a regional usage note is supplied."
+    }
+  },
+  "ka": {
+    "targetIds": {
+      "8979443": "Spelling error: ფეღმძიმედ uses ღ instead of ხ in ფეხმძიმედ. Compare English Wiktionary ფეხმძიმე revision 84119833. Excluded before publication.",
+      "7980340": "Demonstrative mismatch: target ეს (this) is paired with English that. Defer this pair until its recall prompt is disambiguated."
+    }
+  }
+}
